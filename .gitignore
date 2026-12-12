@@ -2,3 +2,4 @@ __pycache__/
 .vscode
 chest_xray
 notebooks
+.venv
